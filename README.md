@@ -47,26 +47,17 @@ This paper uses the CWRU and SEU public datasets. If you use the code in this pa
 ## Citation format
 The citation format of the paper repository is：
 
-@software{amstlldj_2025_15148882,
-  author       = {Hongliang Dai, Dongjie Lin, Junpu He, Xinyu Fang, Siting Huang},
-  title        = {amstlldj/DLRSD-SMOTE: v1.0.0},
-  month        = apr,
-  year         = 2025,
-  publisher    = {Zenodo},
-  version      = {v1.0.0},
-  doi          = {10.5281/zenodo.15148882},
-  url          = {https://doi.org/10.5281/zenodo.15148882},
-  swhid        = {swh:1:dir:0bb059f1238a40321849a1b562115347aed38a88
-                   ;origin=https://doi.org/10.5281/zenodo.15148881;vi
-                   sit=swh:1:snp:61d7b3083fcc7fd599982eb07fd885fa0a42
-                   a551;anchor=swh:1:rel:66dc4daa4cd603c2933ddcae1fc0
-                   b9e43c864b6b;path=amstlldj-DLRSD-SMOTE-5a1079d
-                  },
+@article{DAI2025114944,
+title = {Deep Long-Range Spatiotemporal Dependency Synthetic Minority Oversampling Technique for Imbalance-bearing Fault Diagnosis},
+journal = {Knowledge-Based Systems},
+pages = {114944},
+year = {2025},
+issn = {0950-7051},
+doi = {https://doi.org/10.1016/j.knosys.2025.114944},
+url = {https://www.sciencedirect.com/science/article/pii/S0950705125019823},
+author = {Hong-Liang Dai and Dong-Jie Lin and Jun-Pu He and Si-Ting Huang and Xin-Yu Fang},
+keywords = {Data imbalance, Fault diagnosis, Synthetic Minority Oversampling Technique (SMOTE), Deep Learning, Data Augmentation, Generative Models}
 }
-
-or
-
-@misc{DLRSD-SMOTE, author = {Hongliang Dai, Dongjie Lin, Junpu He, Xinyu Fang, Siting Huang}, title = {DLRSD-SMOTE}, year = {2025}, publisher = {Zenodo}, doi = {10.5281/zenodo.15148882}, url = {https://github.com/amstlldj/DLRSD-SMOTE}}
 
 ## Subsequent maintenance plan
 There is still room for improvement in the readability of the project code. We plan to refactor the code of the entire project and upload the weight file in the future.(2025-3-26)
